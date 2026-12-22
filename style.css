@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Cookie&family=Imperial+Script&display=swap');img,
+@import url("https://fonts.googleapis.com/css2?family=Cookie&family=Imperial+Script&display=swap");
+img,
 video {
     max-width: 75%;
     height: auto;
@@ -33,7 +34,7 @@ body {
     font-family: "Cookie", cursive;
     text-align: center;
     font-weight: 200;
-    font-size: larger
+    font-size: larger;
 }
 
 h1,
@@ -64,5 +65,5 @@ nav li {
 }
 .site-title {
     font-family: "Imperial Script", cursive;
-    font-size: xx-large
+    font-size: xx-large;
 }
