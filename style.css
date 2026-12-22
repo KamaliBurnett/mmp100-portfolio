@@ -1,4 +1,4 @@
-img,
+@import url('https://fonts.googleapis.com/css2?family=Cookie&family=Imperial+Script&display=swap');img,
 video {
     max-width: 75%;
     height: auto;
@@ -30,7 +30,10 @@ h2 {
     font-size: 2rem;
 }
 body {
-    font-family: Arial, sans-serif;
+    font-family: "Cookie", cursive;
+    text-align: center;
+    font-weight: 200;
+    font-size: larger
 }
 
 h1,
@@ -39,14 +42,14 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: "Raleway", serif;
+    font-family: "Imperial Script", cursive;
 }
-p{
-  text-align: left;
+p {
+    text-align: left;
 }
 
-h1{
-  text-align: center;
+h1 {
+    text-align: center;
 }
 nav ul {
     list-style: none;
@@ -54,7 +57,12 @@ nav ul {
     margin: 0;
 }
 
-nav li{
-  display: inline-block;
-  margin-right: 20px;
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+    text-align: center;
+}
+.site-title {
+    font-family: "Imperial Script", cursive;
+    font-size: xx-large
 }
