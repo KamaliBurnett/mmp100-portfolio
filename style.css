@@ -1,16 +1,60 @@
-img, video{
-	max-width: 100%;
-	height: auto;
+img,
+video {
+    max-width: 75%;
+    height: auto;
 }
-body{
+body {
     max-width: 90%;
     margin-left: auto;
     margin-right: auto;
     color: deepskyblue;
-    background-color: #F3FDFE   
-    
+    background-color: #f3fdfe;
+}
+a {
+    color: deepskyblue;
+}
+a:hover {
+    color: #000000;
+}
+a:visited {
+    color: rgb(0, 128, 171);
+}
+html {
+    font-size: 100%;
 }
 
-a:visited{
-    color: black
+h1 {
+    font-size: 3rem;
+}
+h2 {
+    font-size: 2rem;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Raleway", serif;
+}
+p{
+  text-align: left;
+}
+
+h1{
+  text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li{
+  display: inline-block;
+  margin-right: 20px;
 }
