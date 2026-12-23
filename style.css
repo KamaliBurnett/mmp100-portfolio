@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Cookie&family=Imperial+Script&display=swap");
 img,
 video {
-    max-width: 75%;
+    max-width: 60%;
     height: auto;
 }
 body {
@@ -18,7 +18,7 @@ a:hover {
     color: #000000;
 }
 a:visited {
-    color: rgb(0, 128, 171);
+    color: rgb(0, 98, 255);
 }
 html {
     font-size: 100%;
