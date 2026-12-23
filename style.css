@@ -8,11 +8,11 @@ body {
     max-width: 90%;
     margin-left: auto;
     margin-right: auto;
-    color: deepskyblue;
-    background-color: #f3fdfe;
+    color: #f3fdfe;
+    background-color: deepskyblue;
 }
 a {
-    color: deepskyblue;
+    color: #f3fdfe;
 }
 a:hover {
     color: #000000;
